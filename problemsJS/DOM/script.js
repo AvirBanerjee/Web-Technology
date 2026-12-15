@@ -35,7 +35,30 @@ document.getElementById("removeLastTask").addEventListener("click",function(){
     console.log()
 })
 
-//example=6
-document.getElementById("clickMeButton").addEventListener("click",function(e){
-    console.log(e)
+// exmaple=6
+document.getElementById("clickMeButton").addEventListener("mouseover",function(e){
+    // console.log(e)
+    alert("event")
 })
+
+//example=7
+document.getElementById("teaList").addEventListener("click",function(event){
+    // let hold=document.getElementsByClassName("teaItem")
+    let hold=event.target
+    hold.className = "highlight"
+    console.log(hold)
+})
+
+//example=8
+document.getElementById("feedbackForm").addEventListener("submit",function(e){
+    e.preventDefault()
+    let data=document.getElementById("feedbackInput").value
+    console.log(data)  
+    document.getElementById("feedbackDisplay").innerText = data  
+})
+
+//example=9
+document.addEventListener("DOMContentLoaded",function(){
+    document.getElementById("domStatus").className = "highlight"
+})
+
