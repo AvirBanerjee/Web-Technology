@@ -11,8 +11,12 @@ h1{
     font-style: italic;
     color: blueviolet;
 }
-#generator{
-    height: 300px;
-    width: 400px;
+form{
+    height: 200px;
+    width: 300px;
     background-color:#c97171;
+    text-align: center;
+}
+p{
+    color: azure;
 }
